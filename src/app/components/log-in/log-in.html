@@ -1,0 +1,28 @@
+<div class="main">
+  <h1>Log In</h1>
+
+  <form action="">
+    <label for="first"> Email Id: </label>
+    <input type="text" id="first" name="first" [(ngModel)]="userLogIn.emailId" placeholder="Enter your Email Id" required />
+
+    <label for="password"> Password: </label>
+    <input
+      type="password"
+      id="password"
+      name="password"
+      [(ngModel)]="userLogIn.password"
+      placeholder="Enter your Password"
+      required
+    />
+
+    <div class="wrap">
+      <button type="submit" (click)="onLogIn()">Log In</button>
+    </div>
+  </form>
+
+  <p>
+    Don't have an account?
+    <a routerLink="/sign-up" style="text-decoration: none"> Sign up </a>
+  </p>
+</div>
+
